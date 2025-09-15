@@ -64,6 +64,12 @@ public String getNome() {
 	return nome;
 }
 
+@Override
+public String toString() {
+	return "Utente [nome=" + nome + ", genero=" + genero + ", idade=" + idade + ", altura=" + altura + ", peso=" + peso
+			+ "]";
+}
+
 /**
  * @return the genero
  */
