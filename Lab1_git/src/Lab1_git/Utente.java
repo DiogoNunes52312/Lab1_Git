@@ -78,10 +78,7 @@ public class Utente {
                 + "]";
     }
 
-    /**
-     * Calcula o Índice de Massa Corporal (IMC).
-     * @return o valor do IMC
-     */
+   
     public float calcularIMC() {
         return peso / (altura * altura);
     }
